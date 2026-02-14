@@ -230,6 +230,8 @@ def get_item_by_id_dfs_iterative(
                         counter += 1
                         if lab.id == item_id:
                             return FoundItem(task, counter)
+                        if task.id == item_id:
+                            return FoundItem(task,counter)
 
                         for step in task.steps:
                             counter += 1
